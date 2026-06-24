@@ -2,6 +2,7 @@
   "expo": {
     "name": "fayda-wallet-demo",
     "slug": "fayda-wallet-demo",
+    "scheme": "faydademo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -24,6 +25,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-web-browser"
+    ]
   }
 }
